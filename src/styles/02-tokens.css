@@ -1,0 +1,33 @@
+:root {
+  color-scheme: light;
+
+  /* Цвета: холодный фарфор, чернила, ультрамарин, стекло, сигнальный жёлтый */
+  --porcelain: #f3f6fa;
+  --ink: #182336;
+  --ink-soft: #4b5668;
+  --ultra: #2548d8;
+  --ultra-deep: #1b37b0;
+  --glass: #b9d5ee;
+  --signal: #ebcb48;
+  --white: #ffffff;
+
+  /* Типографика */
+  --font-body: "Golos Text", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Unbounded", "Golos Text", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Ритм и сетка */
+  --wrap-max: 1440px;
+  --pad: clamp(20px, 4.4vw, 64px);
+  --gutter: 24px;
+  --section-gap: clamp(4.5rem, 8vw, 9rem);
+  --header-h: 64px;
+
+  /* Движение */
+  --ease-out: cubic-bezier(0.2, 0.75, 0.2, 1);
+}
+
+@media (min-width: 760px) {
+  :root {
+    --header-h: 76px;
+  }
+}

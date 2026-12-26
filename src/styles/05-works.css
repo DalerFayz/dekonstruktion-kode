@@ -1,0 +1,271 @@
+/* Работы: три разных разворота в одной визуальной системе */
+
+.works {
+  padding-block: clamp(3rem, 5vw, 5rem) var(--section-gap);
+}
+
+.work {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gutter);
+  align-items: center;
+}
+
+.work + .work {
+  margin-top: clamp(4.5rem, 9vw, 9.5rem);
+}
+
+.work__copy {
+  min-width: 0;
+}
+
+.work__title {
+  margin-bottom: 18px;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.55vw, 3.35rem);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+  overflow-wrap: anywhere;
+}
+
+.work__desc {
+  max-width: 35ch;
+  color: var(--ink-soft);
+  font-size: clamp(1.0625rem, 1.25vw, 1.1875rem);
+  line-height: 1.58;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 26px;
+}
+
+.tags li {
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(185, 213, 238, 0.36);
+  color: var(--ink);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.work__visual {
+  min-width: 0;
+}
+
+.work__art {
+  width: 100%;
+  height: auto;
+}
+
+/* Один столбец на узких экранах */
+
+@media (max-width: 899px) {
+  .work__copy {
+    grid-column: 1 / -1;
+  }
+
+  .work__visual {
+    grid-column: 1 / -1;
+    margin-top: clamp(1.75rem, 4vw, 2.75rem);
+  }
+
+  .work__desc {
+    max-width: 42ch;
+  }
+
+  .work--quiz .work__visual {
+    width: min(100%, 540px);
+    margin-inline: auto;
+  }
+
+  .work--kinomir .work__visual {
+    width: min(100%, 720px);
+    margin-inline: auto;
+  }
+}
+
+/* Kinomir: текст слева, широкий кадр справа */
+
+@media (min-width: 900px) {
+  .work--kinomir .work__copy {
+    grid-column: 1 / span 4;
+    padding-block: 10px;
+  }
+
+  .work--kinomir .work__visual {
+    grid-column: 5 / -1;
+  }
+
+  .work--kinomir .work__desc {
+    max-width: 31ch;
+  }
+
+  /* Daleron Market: текст справа сверху, горизонтальная схема во всю ширину */
+
+  .work--daleron .work__copy {
+    grid-column: 8 / -1;
+  }
+
+  .work--daleron .work__desc {
+    max-width: 36ch;
+  }
+
+  .work--daleron .work__visual {
+    grid-column: 1 / -1;
+    margin-top: clamp(2rem, 4vw, 3.25rem);
+  }
+
+  /* Telegram Quiz Bot: вертикальная схема слева, текст справа */
+
+  .work--quiz .work__visual {
+    grid-column: 1 / span 6;
+    grid-row: 1;
+    width: min(100%, 560px);
+  }
+
+  .work--quiz .work__copy {
+    grid-column: 8 / -1;
+    grid-row: 1;
+  }
+
+  .work--quiz .work__desc {
+    max-width: 32ch;
+  }
+}
+
+@media (min-width: 1200px) {
+  .work--daleron .work__title {
+    font-size: clamp(2.4rem, 3.7vw, 3.65rem);
+  }
+}
+
+/* Daleron Market: схема «изменения → контейнер → VPS» */
+
+.pipeline {
+  --icon: clamp(118px, 11.5vw, 164px);
+  width: 100%;
+  padding-top: 6px;
+}
+
+.pipeline__steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--gutter);
+}
+
+.pipeline__step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.pipeline__step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: calc(var(--icon) / 2 - 1px);
+  left: calc(50% + var(--icon) / 2 + 14px);
+  width: calc(100% + var(--gutter) - var(--icon) - 28px);
+  height: 2px;
+  border-radius: 2px;
+  background: rgba(37, 72, 216, 0.42);
+}
+
+.pipeline__step:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  top: calc(var(--icon) / 2 - 5px);
+  left: calc(150% + var(--gutter) - var(--icon) / 2 - 23px);
+  width: 9px;
+  height: 9px;
+  border-top: 2px solid rgba(37, 72, 216, 0.62);
+  border-right: 2px solid rgba(37, 72, 216, 0.62);
+  transform: rotate(45deg);
+}
+
+.pipeline__icon {
+  width: var(--icon);
+  height: auto;
+  overflow: visible;
+}
+
+.pipeline__label {
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: clamp(0.9375rem, 1.25vw, 1.125rem);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+
+.pipeline__loop {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: clamp(1.75rem, 3.4vw, 2.75rem);
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+
+.pipeline__loop svg {
+  flex: none;
+  width: 27px;
+  height: 22px;
+  color: var(--ultra);
+}
+
+.work--daleron .work__caption {
+  justify-content: center;
+  margin-top: 16px;
+}
+
+@media (max-width: 640px) {
+  .pipeline {
+    --icon: 104px;
+  }
+
+  .pipeline__steps {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .pipeline__step {
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    padding-left: 4px;
+    text-align: left;
+  }
+
+  .pipeline__step:not(:last-child)::after {
+    top: calc(100% + 4px);
+    left: calc(4px + var(--icon) / 2 - 1px);
+    width: 2px;
+    height: 20px;
+    border-radius: 2px;
+  }
+
+  .pipeline__step:not(:last-child)::before {
+    top: calc(100% + 17px);
+    left: calc(4px + var(--icon) / 2 - 5px);
+    transform: rotate(135deg);
+  }
+
+  .pipeline__loop {
+    justify-content: flex-start;
+  }
+
+  .work--daleron .work__caption {
+    justify-content: flex-start;
+  }
+}

@@ -1,0 +1,47 @@
+<svg class="contact__mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="cm-face-1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".98"/>
+      <stop offset="1" stop-color="#DCE9F7" stop-opacity=".9"/>
+    </linearGradient>
+    <linearGradient id="cm-face-4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3057EC"/>
+      <stop offset="1" stop-color="#1D3FC4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ось, на которую собраны плоскости -->
+  <line x1="160" y1="56" x2="160" y2="288" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="160" cy="54" r="4.5" fill="#FFFFFF"/>
+  <circle cx="160" cy="290" r="4.5" fill="#FFFFFF"/>
+
+  <!-- Внешняя плита -->
+  <path d="M160 104 298 184 160 264 22 184Z" fill="#8FB4DD" stroke="#182336" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M160 90 298 170 160 250 22 170Z" fill="url(#cm-face-1)" stroke="#182336" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M160 108 278 176 160 244 42 176Z" fill="none" stroke="#182336" stroke-opacity=".2" stroke-width="1.4"/>
+  <path d="M34 170h14M41 163v14M272 170h14M279 163v14" fill="none" stroke="#182336" stroke-opacity=".4" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- Средняя плита -->
+  <path d="M160 107 266 168 160 229 54 168Z" fill="#7FA6D3" stroke="#182336" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M160 95 266 156 160 217 54 156Z" fill="#B9D5EE" stroke="#182336" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M160 112 242 160 160 208 78 160Z" fill="none" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="1.4"/>
+
+  <!-- Внутренняя плита -->
+  <path d="M160 107 238 152 160 197 82 152Z" fill="#6E96C8" stroke="#182336" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M160 97 238 142 160 187 82 142Z" fill="#F3F6FA" stroke="#182336" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- Ядро -->
+  <path d="M160 109 208 137 160 165 112 137Z" fill="#14277F" stroke="#182336" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M160 101 208 129 160 157 112 129Z" fill="url(#cm-face-4)" stroke="#182336" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- Сигнальный узел -->
+  <circle cx="160" cy="129" r="12" fill="#EBCB48" stroke="#182336" stroke-width="2.4"/>
+  <circle cx="156" cy="125" r="2.6" fill="#FFFFFF" fill-opacity=".9"/>
+
+  <!-- Выноска -->
+  <g class="mark-note">
+    <path d="M232 48H214L192 82" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="192" cy="82" r="3" fill="#FFFFFF" fill-opacity=".85"/>
+    <text x="240" y="53" class="mark-caption">собрано</text>
+  </g>
+</svg>

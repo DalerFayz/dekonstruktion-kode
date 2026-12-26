@@ -1,0 +1,51 @@
+<svg class="work__art" viewBox="0 0 760 460" role="img" aria-labelledby="kinomir-art-title kinomir-art-desc">
+  <title id="kinomir-art-title">Kinomir — концептуальная схема</title>
+  <desc id="kinomir-art-desc">Веер из трёх абстрактных карточек-кадров и увеличительное стекло поверх них: поиск по каталогу фильмов и сериалов.</desc>
+  <defs>
+    <clipPath id="kinomir-clip-1"><rect x="108" y="118" width="190" height="256" rx="16"/></clipPath>
+    <clipPath id="kinomir-clip-2"><rect x="272" y="64" width="214" height="310" rx="18"/></clipPath>
+    <clipPath id="kinomir-clip-3"><rect x="452" y="126" width="190" height="256" rx="16"/></clipPath>
+  </defs>
+
+  <g transform="rotate(-10 203 246)">
+    <rect x="108" y="130" width="190" height="256" rx="16" fill="#9FB9D6" fill-opacity=".8"/>
+    <rect x="108" y="118" width="190" height="256" rx="16" fill="#B9D5EE" fill-opacity=".68"/>
+    <g clip-path="url(#kinomir-clip-1)">
+      <circle cx="203" cy="190" r="46" fill="#F3F6FA" fill-opacity=".9"/>
+      <circle cx="203" cy="190" r="46" fill="none" stroke="#182336" stroke-opacity=".35" stroke-width="1.2"/>
+      <path d="M108 330 L162 252 L212 306 L252 270 L298 336 V374 H108 Z" fill="#182336" fill-opacity=".16"/>
+      <path d="M126 140 H176" stroke="#FFFFFF" stroke-opacity=".75" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <rect x="108" y="118" width="190" height="256" rx="16" fill="none" stroke="#182336" stroke-width="1.8"/>
+  </g>
+
+  <g transform="rotate(9 547 254)">
+    <rect x="452" y="138" width="190" height="256" rx="16" fill="#9FB9D6" fill-opacity=".8"/>
+    <rect x="452" y="126" width="190" height="256" rx="16" fill="#EAF2FA" fill-opacity=".94"/>
+    <g clip-path="url(#kinomir-clip-3)">
+      <circle cx="547" cy="198" r="42" fill="none" stroke="#2548D8" stroke-width="15" stroke-opacity=".9"/>
+      <path d="M474 330 H620 M474 346 H568 M474 362 H598" stroke="#182336" stroke-opacity=".3" stroke-width="5" stroke-linecap="round"/>
+      <path d="M474 156 H522" stroke="#FFFFFF" stroke-opacity=".9" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <rect x="452" y="126" width="190" height="256" rx="16" fill="none" stroke="#182336" stroke-width="1.8"/>
+  </g>
+
+  <g transform="rotate(1.5 379 219)">
+    <rect x="272" y="78" width="214" height="310" rx="18" fill="#9FB9D6" fill-opacity=".85"/>
+    <rect x="272" y="64" width="214" height="310" rx="18" fill="#FFFFFF" fill-opacity=".94"/>
+    <g clip-path="url(#kinomir-clip-2)">
+      <circle cx="432" cy="164" r="72" fill="#2548D8"/>
+      <path d="M272 286 C328 238 384 300 438 270 C458 259 472 250 486 256 V374 H272 Z" fill="#B9D5EE" fill-opacity=".82"/>
+      <circle cx="316" cy="108" r="9" fill="#EBCB48"/>
+      <rect x="298" y="318" width="96" height="7" rx="3.5" fill="#182336" fill-opacity=".6"/>
+      <rect x="298" y="333" width="62" height="5" rx="2.5" fill="#182336" fill-opacity=".26"/>
+    </g>
+    <rect x="272" y="64" width="214" height="310" rx="18" fill="none" stroke="#182336" stroke-width="1.8"/>
+  </g>
+
+  <path d="M392 354 L500 444" fill="none" stroke="#2548D8" stroke-width="15" stroke-linecap="round"/>
+  <circle cx="330" cy="292" r="84" fill="#FFFFFF" fill-opacity=".10" stroke="#2548D8" stroke-width="11"/>
+  <circle cx="330" cy="292" r="69" fill="none" stroke="#182336" stroke-opacity=".16" stroke-width="1.2"/>
+  <path d="M251 263 A84 84 0 0 1 288 219" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-opacity=".92"/>
+  <circle cx="502" cy="446" r="7" fill="#EBCB48" stroke="#182336" stroke-width="1.6"/>
+</svg>

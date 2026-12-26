@@ -1,0 +1,117 @@
+/* Подход: человеческий голос и факты без декоративной упаковки */
+
+.approach {
+  padding-block: var(--section-gap);
+  background: var(--white);
+}
+
+.approach__grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gutter);
+  row-gap: 32px;
+  align-items: start;
+}
+
+.approach__title {
+  grid-column: 1 / -1;
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 4.4vw, 4rem);
+  font-weight: 600;
+  line-height: 1.03;
+  letter-spacing: -0.05em;
+  text-wrap: balance;
+}
+
+.approach__title span {
+  display: block;
+}
+
+.approach__indent {
+  padding-left: 0.55em;
+}
+
+.approach__body {
+  grid-column: 1 / -1;
+  max-width: 46rem;
+}
+
+.approach__body > p {
+  font-size: clamp(1.125rem, 1.5vw, 1.375rem);
+  line-height: 1.56;
+  color: var(--ink);
+}
+
+.approach__body > p + p {
+  margin-top: 1.1em;
+  color: var(--ink-soft);
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(142px, 1fr));
+  gap: 22px 28px;
+  margin-top: clamp(2.25rem, 4.5vw, 3.5rem);
+  padding-top: 0;
+}
+
+.facts dt {
+  margin-bottom: 6px;
+  color: var(--ink-soft);
+  font-size: 0.8125rem;
+  line-height: 1.35;
+}
+
+.facts dd {
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+@media (max-width: 599px) {
+  .facts {
+    grid-template-columns: 1fr;
+    gap: 0;
+    margin-top: 2rem;
+  }
+
+  .facts > div {
+    display: grid;
+    grid-template-columns: 74px minmax(0, 1fr);
+    gap: 12px;
+    align-items: baseline;
+    padding-block: 12px;
+    border-top: 1px solid rgba(24, 35, 54, 0.12);
+  }
+
+  .facts > div:last-child {
+    border-bottom: 1px solid rgba(24, 35, 54, 0.12);
+  }
+
+  .facts dt {
+    margin-bottom: 0;
+  }
+}
+
+@media (min-width: 1000px) {
+  .approach__grid {
+    row-gap: 48px;
+  }
+
+  .approach__title {
+    grid-column: 1 / span 6;
+    padding-top: 6px;
+  }
+
+  .approach__body {
+    grid-column: 7 / -1;
+    max-width: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .approach__indent {
+    padding-left: 0.34em;
+  }
+}

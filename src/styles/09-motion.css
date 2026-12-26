@@ -1,0 +1,77 @@
+/* Движение: одна сцена сборки в hero и отклик на наведение */
+
+@keyframes slab-settle-1 {
+  from { opacity: 0; transform: translate(-26px, 34px); }
+  to { opacity: 1; transform: translate(0, 0); }
+}
+
+@keyframes slab-settle-2 {
+  from { opacity: 0; transform: translate(-16px, 24px); }
+  to { opacity: 1; transform: translate(0, 0); }
+}
+
+@keyframes slab-settle-3 {
+  from { opacity: 0; transform: translate(10px, 22px); }
+  to { opacity: 1; transform: translate(0, 0); }
+}
+
+@keyframes slab-settle-4 {
+  from { opacity: 0; transform: translate(22px, 26px); }
+  to { opacity: 1; transform: translate(0, 0); }
+}
+
+@keyframes notes-appear {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sculpture .slab {
+    transition: transform 0.45s var(--ease-out);
+  }
+
+  .sculpture .slab--1 { animation: slab-settle-1 0.72s 0.04s var(--ease-out) backwards; }
+  .sculpture .slab--2 { animation: slab-settle-2 0.72s 0.14s var(--ease-out) backwards; }
+  .sculpture .slab--3 { animation: slab-settle-3 0.72s 0.24s var(--ease-out) backwards; }
+  .sculpture .slab--4 { animation: slab-settle-4 0.72s 0.34s var(--ease-out) backwards; }
+
+  .sculpture__notes {
+    animation: notes-appear 0.5s 0.6s var(--ease-out) backwards;
+  }
+
+  .sculpture .timer-line {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: line-draw 0.9s 0.45s var(--ease-out) forwards;
+  }
+
+  @keyframes line-draw {
+    to { stroke-dashoffset: 0; }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+  .sculpture:hover .slab--1 { transform: translate(-6px, 6px); }
+  .sculpture:hover .slab--2 { transform: translate(-2px, 2px); }
+  .sculpture:hover .slab--3 { transform: translate(3px, -3px); }
+  .sculpture:hover .slab--4 { transform: translate(7px, -7px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .sculpture .slab {
+    transform: none !important;
+  }
+}

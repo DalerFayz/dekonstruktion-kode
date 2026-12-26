@@ -1,0 +1,116 @@
+/* Компетенции: услуги, затем открытый стек */
+
+.capabilities {
+  padding-block: var(--section-gap);
+}
+
+.services {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  margin-top: clamp(2.25rem, 4.5vw, 4rem);
+}
+
+.service {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.service__icon {
+  width: 44px;
+  height: 44px;
+}
+
+.service h3 {
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: clamp(1.02rem, 1.45vw, 1.25rem);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+}
+
+.service p {
+  margin-top: 8px;
+  color: var(--ink-soft);
+  font-size: 0.9875rem;
+  line-height: 1.5;
+}
+
+.stack {
+  margin-top: clamp(3.5rem, 7vw, 6.5rem);
+}
+
+.stack__eyebrow {
+  margin-bottom: 22px;
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+}
+
+.stack__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+.stack-group h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+}
+
+.stack-group h3::before {
+  content: "";
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--ultra);
+}
+
+.stack-group:nth-child(2) h3::before { background: var(--ink); }
+.stack-group:nth-child(3) h3::before { background: #6e9ccb; }
+.stack-group:nth-child(4) h3::before { background: var(--signal); }
+
+.stack-group li {
+  color: var(--ink-soft);
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.stack-group li + li {
+  margin-top: 2px;
+}
+
+@media (min-width: 560px) {
+  .stack__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 36px 28px;
+  }
+}
+
+@media (min-width: 760px) {
+  .services {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 64px;
+  }
+}
+
+@media (min-width: 1000px) {
+  .stack__grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 28px 24px;
+  }
+}

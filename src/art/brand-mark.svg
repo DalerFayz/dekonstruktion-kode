@@ -1,0 +1,6 @@
+<svg class="brand__mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28" aria-hidden="true" focusable="false">
+  <path d="M14 2.2 25.4 8 14 13.8 2.6 8Z" fill="#2548D8"/>
+  <path d="M14 8.2 25.4 14 14 19.8 2.6 14Z" fill="#B9D5EE" stroke="#182336" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M14 14.2 25.4 20 14 25.8 2.6 20Z" fill="#FFFFFF" stroke="#182336" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="14" cy="14" r="2.7" fill="#EBCB48" stroke="#182336" stroke-width="1.2"/>
+</svg>

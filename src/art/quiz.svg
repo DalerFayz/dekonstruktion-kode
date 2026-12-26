@@ -1,0 +1,54 @@
+<svg class="work__art" viewBox="0 0 540 500" role="img" aria-labelledby="quiz-art-title quiz-art-desc">
+  <title id="quiz-art-title">Telegram Quiz Bot — концептуальная схема</title>
+  <desc id="quiz-art-desc">Карточка вопроса с тремя вариантами ответа и отмеченным правильным ответом; рядом бумажный самолётик, база данных и переключатель управления контентом.</desc>
+
+  <g transform="rotate(6 255 240)">
+    <rect x="104" y="136" width="292" height="206" rx="26" fill="#B9D5EE" fill-opacity=".62"/>
+    <path d="M136 170 H262 M136 188 H224" stroke="#182336" stroke-opacity=".28" stroke-width="5" stroke-linecap="round"/>
+    <rect x="104" y="136" width="292" height="206" rx="26" fill="none" stroke="#182336" stroke-width="1.8"/>
+  </g>
+
+  <g transform="rotate(-3 260 276)">
+    <rect x="72" y="165" width="376" height="244" rx="30" fill="#9FB9D6" fill-opacity=".85"/>
+    <rect x="72" y="154" width="376" height="244" rx="30" fill="#FFFFFF" fill-opacity=".95"/>
+    <rect x="70" y="152" width="380" height="248" rx="32" fill="none" stroke="#182336" stroke-width="1.8"/>
+  </g>
+
+  <g transform="rotate(-3 260 276)">
+    <text x="106" y="328" font-family="'Unbounded', sans-serif" font-weight="600" font-size="156" fill="#2548D8" letter-spacing="-8">?</text>
+
+    <rect x="234" y="184" width="182" height="36" rx="18" fill="#EAF2FA" stroke="#182336" stroke-opacity=".3" stroke-width="1.4"/>
+    <path d="M254 202 H340" stroke="#182336" stroke-opacity=".34" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="390" cy="202" r="7.5" fill="none" stroke="#182336" stroke-opacity=".35" stroke-width="1.6"/>
+
+    <rect x="234" y="232" width="182" height="36" rx="18" fill="#EAF2FA" stroke="#182336" stroke-opacity=".3" stroke-width="1.4"/>
+    <path d="M254 250 H316" stroke="#182336" stroke-opacity=".34" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="390" cy="250" r="7.5" fill="none" stroke="#182336" stroke-opacity=".35" stroke-width="1.6"/>
+
+    <rect x="234" y="280" width="182" height="36" rx="18" fill="#2548D8"/>
+    <path d="M254 298 H326" stroke="#FFFFFF" stroke-opacity=".92" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="390" cy="298" r="11" fill="#EBCB48" stroke="#182336" stroke-width="1.6"/>
+    <path d="M385 298 L389 302 L396 293" fill="none" stroke="#182336" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g>
+    <path d="M407 344 V432 A54 19 0 0 0 515 432 V344" fill="#B9D5EE" fill-opacity=".58" stroke="#182336" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M407 370 A54 19 0 0 0 515 370 M407 398 A54 19 0 0 0 515 398" fill="none" stroke="#182336" stroke-opacity=".32" stroke-width="1.4"/>
+    <ellipse cx="461" cy="344" rx="54" ry="19" fill="#FFFFFF" fill-opacity=".9" stroke="#182336" stroke-width="1.8"/>
+    <circle cx="461" cy="344" r="7" fill="#EBCB48" stroke="#182336" stroke-width="1.5"/>
+  </g>
+
+  <g transform="rotate(-4 132 426)">
+    <rect x="76" y="410" width="112" height="44" rx="22" fill="#9FB9D6" fill-opacity=".85"/>
+    <rect x="76" y="404" width="112" height="44" rx="22" fill="#FFFFFF" fill-opacity=".95" stroke="#182336" stroke-width="1.7"/>
+    <rect x="88" y="417" width="88" height="18" rx="9" fill="#B9D5EE" fill-opacity=".7" stroke="#182336" stroke-opacity=".25" stroke-width="1.2"/>
+    <circle cx="148" cy="426" r="13" fill="#2548D8" stroke="#182336" stroke-width="1.5"/>
+    <circle cx="148" cy="426" r="4" fill="#EBCB48"/>
+  </g>
+
+  <g transform="rotate(4 404 110)">
+    <path d="M482 48 L338 104 L392 121 L406 162 L430 129 Z" fill="#FFFFFF" fill-opacity=".88" stroke="#2548D8" stroke-width="3.6" stroke-linejoin="round"/>
+    <path d="M392 121 L482 48" fill="none" stroke="#2548D8" stroke-width="2" stroke-opacity=".65" stroke-linejoin="round"/>
+    <circle cx="338" cy="104" r="6" fill="#EBCB48" stroke="#182336" stroke-width="1.5"/>
+  </g>
+</svg>

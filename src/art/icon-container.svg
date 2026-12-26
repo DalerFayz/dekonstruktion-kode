@@ -1,0 +1,12 @@
+<svg class="pipeline__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" aria-hidden="true" focusable="false">
+  <!-- Боковые грани с толщиной -->
+  <path d="M24 44 70 66V127L24 105Z" fill="#B9D5EE" stroke="#182336" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M116 44 70 66V127L116 105Z" fill="#2548D8" stroke="#182336" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M37 50v61M53 58v61" fill="none" stroke="#182336" stroke-opacity=".28" stroke-width="2" stroke-linecap="round"/>
+  <path d="M85 59v61M101 51v61" fill="none" stroke="#FFFFFF" stroke-opacity=".38" stroke-width="2" stroke-linecap="round"/>
+  <!-- Верхняя грань -->
+  <path d="M70 22 116 44 70 66 24 44Z" fill="#FFFFFF" stroke="#182336" stroke-width="2.4" stroke-linejoin="round"/>
+  <circle cx="70" cy="44" r="15" fill="none" stroke="#182336" stroke-opacity=".22" stroke-width="1.6"/>
+  <circle cx="70" cy="44" r="7.5" fill="#EBCB48" stroke="#182336" stroke-width="2"/>
+  <path d="M66.5 40.5a5.5 5.5 0 0 1 4.5-2" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg class="pipeline__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" aria-hidden="true" focusable="false">
+  <!-- Нижняя плита -->
+  <path d="M70 81 116 106 70 131 24 106Z" fill="#7FA6D3" stroke="#182336" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M70 73 116 98 70 123 24 98Z" fill="#B9D5EE" stroke="#182336" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Средняя плита -->
+  <path d="M70 49 116 74 70 99 24 74Z" fill="#7FA6D3" stroke="#182336" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M70 41 116 66 70 91 24 66Z" fill="#EAF2FA" stroke="#182336" stroke-width="2.4" stroke-linejoin="round"/>
+  <circle cx="47" cy="78.5" r="4.6" fill="#EBCB48" stroke="#182336" stroke-width="1.8"/>
+  <!-- Верхняя плита -->
+  <path d="M70 17 116 42 70 67 24 42Z" fill="#2548D8" stroke="#182336" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M70 9 116 34 70 59 24 34Z" fill="#FFFFFF" stroke="#182336" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M46 34h48" fill="none" stroke="#182336" stroke-opacity=".2" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="47" cy="46.5" r="4.6" fill="#EBCB48" stroke="#182336" stroke-width="1.8"/>
+  <circle cx="93" cy="46.5" r="3.4" fill="#2548D8"/>
+  <!-- Индикатор нижней плиты -->
+  <circle cx="47" cy="110.5" r="4.6" fill="#EBCB48" stroke="#182336" stroke-width="1.8"/>
+</svg>
