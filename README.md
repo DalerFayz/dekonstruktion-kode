@@ -23,7 +23,10 @@
 - **Блокер контента:** нет проверенных ссылок на проекты и их скриншотов.
   Названия работ не оформлены ссылками, схемы подписаны «Концептуальная
   схема — не скриншот проекта».
-- Репозиторий GitHub и GitHub Pages не создавались, публикация не выполнялась.
+- **Опубликовано:** <https://dalerfayz.github.io/dekonstruktion-kode/> —
+  репозиторий `DalerFayz/dekonstruktion-kode`, GitHub Pages (GitHub Actions),
+  HTTPS. Живой URL проверен 2026-12-26: HTML/CSS/шрифты/favicon/OG отдаются
+  с 200, консоль чистая, переполнения нет на 320–1920 px.
 
 ## Быстрый старт
 
@@ -122,9 +125,14 @@ tests/                  REPORT.md + screenshots/ (контрольные сни�
 
 ## Публикация на GitHub Pages
 
-Ожидаемый репозиторий: `github.com/dalerfayz/dekonstruktion-kode`, адрес —
-<https://dalerfayz.github.io/dekonstruktion-kode/>. Если репозиторий или
-владелец другие — см. «Смена адреса» ниже.
+Сайт уже опубликован по адресу
+<https://dalerfayz.github.io/dekonstruktion-kode/> в репозитории
+`github.com/DalerFayz/dekonstruktion-kode` (ветка `main`, этот каталог —
+корень репозитория). Pages работает в режиме **GitHub Actions**; после
+`git push` в `main` или ручного `gh workflow run deploy.yml` обновляется
+живой сайт.
+
+Чтобы пересоздать публикацию с нуля (другой владелец или имя):
 
 1. Создайте на GitHub репозиторий `dekonstruktion-kode` и отправьте в ветку
    `main` содержимое этой папки (`sites/portfolio`), а не родительского проекта.
@@ -186,7 +194,7 @@ concurrency `group: pages` без отмены активного деплоя.
 ## Чек-лист перед релизом
 
 - [ ] Получен и добавлен хотя бы один прямой подтверждённый контакт.
-- [ ] Создан репозиторий, включены Pages, прошёл workflow, проверен живой URL.
+- [x] Создан репозиторий, включены Pages, прошёл workflow, проверен живой URL.
 - [ ] Проверены OG-превью и Lighthouse на проде.
 - [ ] (Опционально) Добавлены подтверждённые ссылки на проекты и реальные скриншоты.
-- [ ] Обновлены `docs/PROJECT_STATE.md` и запись в `docs/SESSION_LOG.md`.
+- [x] Обновлены `docs/PROJECT_STATE.md` и запись в `docs/SESSION_LOG.md`.

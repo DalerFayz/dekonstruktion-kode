@@ -119,8 +119,11 @@ landmarks, skip-link; весь контент (hero, 3 проекта с опи�
 - `.github/workflows/deploy.yml` — валидный YAML (PyYAML). Версии actions
   сверены с GitHub API 2026-12-26: checkout v7.0.1, setup-node v7.2.0,
   configure-pages v6.0.0, upload-pages-artifact v5.0.1, deploy-pages v5.0.1;
-  закреплены мажорные теги `@v7`, `@v7`, `@v6`, `@v5`, `@v5`. Сам workflow
-  на GitHub не запускался (репозиторий и Pages ещё не созданы).
+  закреплены мажорные теги `@v7`, `@v7`, `@v6`, `@v5`, `@v5`.
+- `deploy.yml` отработал на GitHub: push `main` — run `51968080312`
+  (success, 47 с), ручной `workflow_dispatch` — run `51968518344`
+  (success, 33 с) после переключения Pages на GitHub Actions.
+- Live-путь: `https://dalerfayz.github.io/dekonstruktion-kode/`.
 
 ## 8. Контрольные скриншоты (`tests/screenshots/`)
 
@@ -145,11 +148,32 @@ landmarks, skip-link; весь контент (hero, 3 проекта с опи�
 
 ## 9. Что не проверялось
 
-- Lighthouse / полевые Core Web Vitals на опубликованном URL — впереди, после
-  создания репозитория и включения Pages (локально нет установленного
-  Lighthouse CLI; метрики LCP/CLS/INP подлежат замеру на проде).
-- Реальный запуск `.github/workflows/deploy.yml` на GitHub.
+- Lighthouse / полевые Core Web Vitals на опубликованном URL — Lighthouse CLI
+  локально не установлен; LCP/CLS/INP подлежат замеру на проде.
 - Проверка на физических устройствах (iOS Safari, Android Chrome): адаптив
   проверен в Chromium через Playwright; использованы только широко
   поддерживаемые свойства (`clamp`, `overflow: clip`, `text-wrap: balance`,
   `env()`, `backdrop-filter` с `-webkit-` префиксом).
+
+## 10. Публикация и живой URL (2026-12-26)
+
+- Репозиторий: `github.com/DalerFayz/dekonstruktion-kode` (ветка `main`,
+  содержимое `sites/portfolio`).
+- Адрес: <https://dalerfayz.github.io/dekonstruktion-kode/>; Pages →
+  GitHub Actions. Первый деплой workflow (`51968080312`) лёг поверх
+  устаревшей Jekyll-сборки; после переключения Source на Actions и ручного
+  `workflow_dispatch` (`51968518344`, success) живой URL отдаёт новую
+  главную.
+- `curl`: HTML 200 47 485 байт, `title` = «Dekonstruktion.kode — Full-Stack /
+  Backend developer»; `styles/main.css` 29 091; `assets/favicon.svg` 539;
+  `assets/og.png` 109 027; `assets/fonts/unbounded-cyrillic.woff2` 31 424 и
+  `golos-cyrillic.woff2` 22 032 — все 200, корректные `content-type`. Первый
+  curl после деплоя получил старую страницу из edge-кэша GitHub Pages
+  (`cache-control: max-age=600`, `age: 77`), повторный запрос после
+  обновления — новый HTML.
+- Живой Playwright-прогон (Chromium, 320/390/768/1440/1920): `scrollWidth −
+  clientWidth = 0`, 0 ошибок консоли / `pageerror`, 0 ответов ≥ 400; 7
+  уникальных ответов — все 200 (HTML, CSS, 4 шрифта, favicon); загружены
+  `Golos Text` и `Unbounded`; один `h1`, 12 ссылок; внешние — только Kwork,
+  Fiverr, Upwork.
+- OG-превью в соцсетях и Lighthouse на проде не проверялись.
